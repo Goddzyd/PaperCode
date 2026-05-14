@@ -1,0 +1,49 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.env/
+.venv/
+
+# IDE
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs and outputs
+*.log
+logs/
+runs/
+outputs/
+output/
+results/
+checkpoints/
+checkpoint/
+ckpt/
+save/
+saved/
+weights/
+
+# Model checkpoints
+*.pt
+*.pth
+*.ckpt
+*.pkl
+*.npz
+*.mat
+
+# Dataset files / large data
+data/
+datasets/
+*.h5
+*.hdf5
+
+# Temporary files
+*.tmp
+*.bak
